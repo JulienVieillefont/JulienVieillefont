@@ -1,5 +1,5 @@
 <h3 align="center"> 
-👉&nbsp;<a href="https://github.com/JV-conseil" title="JV conseil 👨‍💻 DevOps • Full Stack Developer • Web App Architect">https://github.com/JV-conseil</a>
+👉&nbsp;<a href="https://github.com/JV-conseil" title="JV conseil 👨‍💻 DevOps • Full Stack Developer • Web App Architect">github.com/JV-conseil</a>
 </h1>
 <!--
 ## Hi there 👋
